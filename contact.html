@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Aurora Travel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Aurora Travel</div>
+
+            <input type="checkbox" id="menu" class="menu-toggle" aria-label="Otvorite navigaciju">
+            <label for="menu" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="pricing.html">Cjenik</a></li>
+                <li><a href="gallery.html">Galerija</a></li>
+                <li><a href="about.html">O nama</a></li>
+                <li><a href="contact.html" class="active">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontakt</h1>
+
+        <section class="map" aria-label="Lokacija u Zagrebu">
+            <iframe 
+                src="https://www.google.com/maps?q=Zagreb&output=embed" 
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa Zagreba">
+            </iframe>
+        </section>
+
+        <section class="contact-form">
+            <form action="#" method="post" aria-label="Kontakt forma">
+                <label>
+                    Ime
+                    <input type="text" name="ime" placeholder="Ime" required>
+                </label>
+
+                <label>
+                    Prezime
+                    <input type="text" name="prezime" placeholder="Prezime" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" name="email" placeholder="Email" required>
+                </label>
+
+                <label>
+                    Država
+                    <select name="drzava" required>
+                        <option value="">Odaberite...</option>
+                        <option value="hrvatska">Hrvatska</option>
+                        <option value="slovenija">Slovenija</option>
+                        <option value="srbija">Srbija</option>
+                    </select>
+                </label>
+
+                <label>
+                    <input type="checkbox" name="newsletter">
+                    Želim se prijaviti na Newsletter
+                </label>
+
+                <label>
+                    Poruka
+                    <textarea name="poruka" placeholder="Vaša poruka..." required></textarea>
+                </label>
+
+                <button type="submit">Pošalji</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Aurora Travel</p>
+    </footer>
+</body>
+</html>
